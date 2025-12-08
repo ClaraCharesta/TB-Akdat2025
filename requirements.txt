@@ -19,3 +19,8 @@ chardet
 idna
 soupsieve
 tqdm
+geopandas
+shapely
+fiona
+pyproj
+rtree
